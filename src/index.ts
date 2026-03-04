@@ -19,20 +19,6 @@ import { AuthTransportWrapper } from '#transports/auth';
 const server = new McpServer({
   name: 'Varlet',
   version: packageJson.version,
-  capabilities: {
-    resources: {
-      description:
-        'Resources for Varlet UI component information and documentation.',
-    },
-    tools: {
-      description:
-        'Tools to help with Varlet component properties, layouts, and documentation.',
-    },
-    prompts: {
-      description:
-        'Prompts to assist with Varlet component usage and best practices.',
-    },
-  },
 });
 
 await registerResources(server);

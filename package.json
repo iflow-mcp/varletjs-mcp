@@ -1,18 +1,17 @@
 {
-  "name": "@fe-fast/varlet-mcp",
+  "name": "@iflow-mcp/varletjs-varlet-mcp",
   "version": "1.0.1",
   "description": "A Model Context Protocol (MCP) server for Varlet UI, providing AI assistants with comprehensive access to Varlet UI documentation, component APIs, and development resources.",
-  "homepage": "https://github.com/varletjs/varlet-mcp#readme",
+  "homepage": "https://github.com/iflow-mcp/varletjs-varlet-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/varletjs/varlet-mcp.git"
+    "url": "https://github.com/iflow-mcp/varletjs-varlet-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/varletjs/varlet-mcp/issues"
+    "url": "https://github.com/iflow-mcp/varletjs-varlet-mcp/issues"
   },
   "bin": {
-    "varlet-mcp-server": "bin/cli.js",
-    "varlet-mcp": "bin/cli.js"
+    "iflow-mcp_varletjs-varlet-mcp": "bin/cli.js"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
